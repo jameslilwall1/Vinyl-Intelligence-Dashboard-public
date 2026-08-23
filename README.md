@@ -7,4 +7,4 @@ repository; nothing here is built from this repo's contents.
 Installed copies check this repository's **Releases** on launch and update
 themselves from it in the background.
 
-Built by [James Lilwall](https://www.jameslilwall.com).
+Created by [James Lilwall](https://www.jameslilwall.com).
